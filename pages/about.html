@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="تعرف على قصة لوفينغ هومز وفريقنا المتخصص في رعاية الحيوانات الأليفة.">
+<title>من نحن · لوفينغ هومز</title>
+<link rel="stylesheet" href="../css/main.css"><link rel="stylesheet" href="../css/navbar.css">
+<style>
+/* Animated Blue Dog Bones Background */
+.bones-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.bone {
+  position: absolute;
+  font-size: 24px;
+  opacity: 0.15;
+  animation: float-bone 20s infinite linear;
+  filter: drop-shadow(0 0 10px rgba(0, 212, 255, 0.5));
+}
+
+.bone:nth-child(1) { left: 10%; animation-delay: 0s; animation-duration: 25s; }
+.bone:nth-child(2) { left: 20%; animation-delay: -5s; animation-duration: 20s; }
+.bone:nth-child(3) { left: 30%; animation-delay: -10s; animation-duration: 28s; }
+.bone:nth-child(4) { left: 40%; animation-delay: -3s; animation-duration: 22s; }
+.bone:nth-child(5) { left: 50%; animation-delay: -8s; animation-duration: 26s; }
+.bone:nth-child(6) { left: 60%; animation-delay: -12s; animation-duration: 24s; }
+.bone:nth-child(7) { left: 70%; animation-delay: -2s; animation-duration: 21s; }
+.bone:nth-child(8) { left: 80%; animation-delay: -7s; animation-duration: 27s; }
+.bone:nth-child(9) { left: 90%; animation-delay: -15s; animation-duration: 23s; }
+.bone:nth-child(10) { left: 15%; animation-delay: -4s; animation-duration: 29s; }
+.bone:nth-child(11) { left: 35%; animation-delay: -11s; animation-duration: 19s; }
+.bone:nth-child(12) { left: 55%; animation-delay: -6s; animation-duration: 30s; }
+.bone:nth-child(13) { left: 75%; animation-delay: -9s; animation-duration: 18s; }
+.bone:nth-child(14) { left: 85%; animation-delay: -13s; animation-duration: 24s; }
+.bone:nth-child(15) { left: 5%; animation-delay: -14s; animation-duration: 22s; }
+
+@keyframes float-bone {
+  0% {
+    transform: translateY(100vh) rotate(0deg) scale(0.8);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.2;
+  }
+  90% {
+    opacity: 0.15;
+  }
+  100% {
+    transform: translateY(-100px) rotate(360deg) scale(1);
+    opacity: 0;
+  }
+}
+
+/* Enhanced Colors - More Prominent & Masculine */
+:root {
+  --primary-blue: #00a8ff;
+  --deep-blue: #0056b3;
+  --bright-cyan: #00d4ff;
+  --masculine-gradient: linear-gradient(135deg, #00a8ff, #0056b3, #00d4ff);
+}
+
+/* Enhanced Page Hero */
+.page-hero {
+  position: relative;
+  padding: 140px 24px 80px;
+  text-align: center;
+}
+
+.page-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 800px;
+  height: 500px;
+  background: radial-gradient(ellipse at top, rgba(0, 168, 255, 0.25), rgba(0, 212, 255, 0.1), transparent 70%);
+  pointer-events: none;
+}
+
+.page-hero h1 {
+  font-size: clamp(2.5rem, 7vw, 4.5rem);
+  font-weight: 900;
+  margin-bottom: 20px;
+  background: linear-gradient(135deg, #00a8ff, #00d4ff, #00ff88, #00d4ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: gradient-shift 3s ease infinite;
+  background-size: 300% 100%;
+  text-shadow: 0 0 40px rgba(0, 168, 255, 0.5);
+}
+
+@keyframes gradient-shift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.page-hero p {
+  color: #94a3b8;
+  font-size: 1.25rem;
+  max-width: 650px;
+  margin: 0 auto;
+  line-height: 1.8;
+}
+
+/* Enhanced Tags */
+.tag {
+  display: inline-block;
+  padding: 8px 20px;
+  background: linear-gradient(135deg, rgba(0, 168, 255, 0.2), rgba(0, 255, 136, 0.1));
+  border: 1px solid rgba(0, 212, 255, 0.4);
+  border-radius: 30px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: #00d4ff;
+  margin-bottom: 20px;
+}
+
+/* Enhanced Cards */
+.card {
+  background: linear-gradient(145deg, rgba(14, 28, 48, 0.95), rgba(20, 40, 70, 0.9));
+  border: 1px solid rgba(0, 168, 255, 0.25);
+  border-radius: 20px;
+  padding: 35px;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  border-color: rgba(0, 212, 255, 0.6);
+  box-shadow: 0 25px 60px rgba(0, 168, 255, 0.25), 0 0 40px rgba(0, 212, 255, 0.15);
+}
+
+.card-icon {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  display: inline-block;
+  padding: 18px;
+  background: linear-gradient(135deg, rgba(0, 168, 255, 0.2), rgba(0, 255, 136, 0.1));
+  border-radius: 16px;
+  border: 1px solid rgba(0, 212, 255, 0.3);
+}
+
+.card h3 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+  color: #e2e8f0;
+}
+
+.card p {
+  color: #8ba0bb;
+  line-height: 1.75;
+  font-size: 0.95rem;
+}
+
+/* Enhanced Section Titles */
+.section-title h2 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 800;
+  margin-bottom: 18px;
+  background: linear-gradient(135deg, #00a8ff, #00d4ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Story Section Enhanced */
+.story-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.story-grid h2 {
+  font-family: 'Cairo', sans-serif;
+  font-size: 2.4rem;
+  font-weight: 800;
+  margin-bottom: 24px;
+  background: linear-gradient(135deg, #00a8ff, #00ff88, #00d4ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1.2;
+}
+
+.story-grid img {
+  width: 100%;
+  border-radius: 20px;
+  max-height: 450px;
+  object-fit: cover;
+  border: 3px solid rgba(0, 168, 255, 0.3);
+  box-shadow: 0 20px 60px rgba(0, 168, 255, 0.2), 0 0 40px rgba(0, 212, 255, 0.1);
+  transition: all 0.4s ease;
+}
+
+.story-grid img:hover {
+  transform: scale(1.02);
+  border-color: rgba(0, 212, 255, 0.6);
+  box-shadow: 0 30px 80px rgba(0, 168, 255, 0.3), 0 0 60px rgba(0, 212, 255, 0.2);
+}
+
+/* Stats Enhanced */
+.stat-n {
+  font-size: 3.5rem;
+  font-weight: 900;
+  background: linear-gradient(135deg, #00a8ff, #00ff88);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.stat-l {
+  color: #8ba0bb;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+/* CTA Button */
+.btn-primary {
+  display: inline-block;
+  padding: 14px 32px;
+  background: linear-gradient(135deg, #00a8ff, #0056b3);
+  color: #fff;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: all 0.4s ease;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 8px 30px rgba(0, 168, 255, 0.4);
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 50px rgba(0, 168, 255, 0.5), 0 0 30px rgba(0, 212, 255, 0.3);
+}
+
+@media(max-width: 768px) {
+  .story-grid { grid-template-columns: 1fr !important; }
+  .page-hero { padding: 120px 20px 60px; }
+}
+</style>
+</head>
+<body>
+<a href="#main-content" class="skip-link">تخطَّ إلى المحتوى الرئيسي</a>
+
+<!-- Animated Blue Dog Bones Background -->
+<div class="bones-bg" aria-hidden="true">
+  <div class="bone">🦴</div>
+  <div class="bone">🦴</div>
+  <div class="bone">🦴</div>
+  <div class="bone">🦴</div>
+  <div class="bone">🦴</div>
+  <div class="bone">🦴</div>
+  <div class="bone">🦴</div>
+  <div class="bone">🦴</div>
+  <div class="bone">🦴</div>
+  <div class="bone">🦴</div>
+  <div class="bone">🦴</div>
+  <div class="bone">🦴</div>
+  <div class="bone">🦴</div>
+  <div class="bone">🦴</div>
+  <div class="bone">🦴</div>
+</div>
+
+<div class="bg-canvas" aria-hidden="true"><div class="bg-orb bg-orb-1"></div><div class="bg-orb bg-orb-2"></div><div class="bg-orb bg-orb-3"></div></div>
+<nav class="navbar" role="navigation" aria-label="القائمة الرئيسية">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo"><div class="logo-icon" aria-hidden="true">🐾</div><div class="logo-text"><span class="logo-name">Loving Homes</span><span class="logo-sub">لوفينغ هومز</span></div></a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html">الرئيسية</a></li><li><a href="about.html" class="active">من نحن</a></li>
+      <li class="nav-dropdown"><a href="services.html">الخدمات</a><div class="dropdown-menu" role="menu"><a href="services.html" role="menuitem">جميع الخدمات</a><a href="grooming.html" role="menuitem">الحلاقة والسبا</a><a href="veterinary.html" role="menuitem">الرعاية البيطرية</a><a href="activities.html" role="menuitem">الأنشطة</a></div></li>
+      <li><a href="packages.html">الحزم</a></li><li><a href="rooms.html">الغرف</a></li><li><a href="gallery.html">المعرض</a></li><li><a href="videos.html">الفيديوهات</a></li><li><a href="contact.html">اتصل بنا</a></li>
+    </ul>
+    <div class="nav-cta"><a href="contact.html" class="btn btn-primary">احجز الآن 🐾</a></div>
+    <button class="burger" aria-label="فتح القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu" role="navigation"><a href="index.html">🏠 الرئيسية</a><a href="about.html" class="active">ℹ️ من نحن</a><a href="services.html">⭐ الخدمات</a><a href="packages.html">📦 الحزم</a><a href="rooms.html">🛏️ الغرف</a><a href="grooming.html">✂️ الحلاقة والسبا</a><a href="veterinary.html">🏥 الرعاية البيطرية</a><a href="activities.html">🎾 الأنشطة</a><a href="gallery.html">🖼️ المعرض</a><a href="videos.html">🎥 الفيديوهات</a><a href="faq.html">❓ الأسئلة الشائعة</a><a href="contact.html">📞 اتصل بنا</a></div>
+
+<main id="main-content">
+<header class="page-hero">
+  <nav class="breadcrumb" aria-label="مسار التنقل"><a href="index.html">الرئيسية</a> <span aria-hidden="true">›</span> <span aria-current="page">من نحن</span></nav>
+  <h1>قصتنا مع الحب 🐾</h1>
+  <p>تأسست لوفينغ هومز بشغف حقيقي لرعاية الحيوانات الأليفة وتقديم أفضل تجربة إقامة ممكنة</p>
+</header>
+
+<!-- STORY -->
+<section class="section section-dark" aria-labelledby="story-title">
+  <div class="container">
+    <div class="story-grid">
+      <div>
+        <span class="tag">قصتنا</span>
+        <h2 id="story-title">نحن نؤمن أن كل حيوان أليف يستحق الأفضل</h2>
+        <p style="color:#8ba0bb;line-height:1.9;margin-bottom:16px;">انطلقت لوفينغ هومز من حلم بسيط: توفير مكان آمن وحنون لكل حيوان أليف عندما يكون أصحابه في سفر أو عمل.</p>
+        <p style="color:#8ba0bb;line-height:1.9;margin-bottom:16px;">مع مرور السنوات، نما فريقنا وتطورت خدماتنا لتشمل كل ما يحتاجه رفيقك من رعاية طبية وترفيه وراحة ومحبة.</p>
+        <p style="color:#8ba0bb;line-height:1.9;margin-bottom:28px;">اليوم، نفخر بأننا البيت الثاني لمئات الحيوانات الأليفة السعيدة في المنطقة.</p>
+        <a href="contact.html" class="btn btn-primary">تواصل مع فريقنا ←</a>
+      </div>
+      <div>
+        <img src="https://th.bing.com/th/id/R.9ade0507b0f26a4e67b0f4bc2ec9462f?rik=z5dmcv%2bFONXRxA&riu=http%3a%2f%2fagricultureegypt.com%2fuploads%2fNews%2fc4a356d6a65644b2bdbdc9294accdb70_Untitled_design_(8).jpg&ehk=h1RaRE3P74FiKW0tUN2Tg4T8pRuBpCg7yzabsL4FsDg%3d&risl=&pid=ImgRaw&r=0" alt="فريق لوفينغ هومز">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section class="section section-deep" aria-labelledby="val-title">
+  <div class="container">
+    <div class="section-title"><span class="tag">قيمنا</span><h2 id="val-title">ما الذي يميزنا</h2></div>
+    <div class="cards-grid">
+      <article class="card"><div class="card-icon">❤️</div><h3>الحب والرعاية</h3><p>كل عضو في فريقنا يحب الحيوانات الأليفة حقاً ويتعامل معها كأفراد من العائلة.</p></article>
+      <article class="card"><div class="card-icon">🛡️</div><h3>الأمان أولاً</h3><p>بيئة آمنة ومحمية بالكامل مع مراقبة متواصلة 24/7 وأنظمة أمان متطورة.</p></article>
+      <article class="card"><div class="card-icon">🏆</div><h3>التميز في الجودة</h3><p>نلتزم بأعلى معايير الجودة في كل خدمة نقدمها لضمان رضاك الكامل.</p></article>
+      <article class="card"><div class="card-icon">🤝</div><h3>الشفافية والثقة</h3><p>تحديثات يومية وصور منتظمة لكي تكون دائماً على تواصل مع رفيقك.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="section section-dark" aria-labelledby="team-title">
+  <div class="container">
+    <div class="section-title"><span class="tag">فريقنا</span><h2 id="team-title">الأيدي المحبة التي ترعى رفيقك</h2></div>
+    <div class="cards-grid">
+      <article class="card" style="text-align:center;">
+        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400" alt="د. كريم السعيد" style="height:180px;width:180px;border-radius:50%;margin:0 auto 20px;object-fit:cover;border:3px solid rgba(0,168,255,0.4);">
+        <h3>د. كريم السعيد</h3>
+        <p style="color:#00d4ff;margin-bottom:8px;font-size:.87rem;">كبير الأطباء البيطريين</p>
+        <p>خبرة 15 عاماً في طب الحيوانات الأليفة وجراحاتها</p>
+      </article>
+      <article class="card" style="text-align:center;">
+        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400" alt="نور الهداء" style="height:180px;width:180px;border-radius:50%;margin:0 auto 20px;object-fit:cover;border:3px solid rgba(0,168,255,0.4);">
+        <h3>نور الهداء</h3>
+        <p style="color:#00d4ff;margin-bottom:8px;font-size:.87rem;">مديرة العمليات</p>
+        <p>متخصصة في سلوك الحيوانات الأليفة وتدريبها</p>
+      </article>
+      <article class="card" style="text-align:center;">
+        <img src="https://thumbs.dreamstime.com/z/professional-veterinarian-examining-german-shepherd-dog-professional-veterinarian-examining-german-shepherd-dog-clinic-144786390.jpg" alt="ليلى Abdullah" style="height:180px;width:180px;border-radius:50%;margin:0 auto 20px;object-fit:cover;border:3px solid rgba(0,168,255,0.4);">
+        <h3>ليلى عبدالله</h3>
+        <p style="color:#00d4ff;margin-bottom:8px;font-size:.87rem;">خبيرة العناية والحلاقة</p>
+        <p>حاصلة على شهادات دولية في تجميل الحيوانات الأليفة</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="section section-deep" aria-label="إحصائياتنا">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat"><span class="stat-n" data-count="500" data-suffix="+">0</span><span class="stat-l">حيوان أليف سعيد</span></div>
+      <div class="stat"><span class="stat-n" data-count="24" data-suffix="/7">0</span><span class="stat-l">رقابة متواصلة</span></div>
+      <div class="stat"><span class="stat-n" data-count="5" data-suffix="⭐">0</span><span class="stat-l">تقييم العملاء</span></div>
+      <div class="stat"><span class="stat-n" data-count="10" data-suffix="+">0</span><span class="stat-l">سنوات خبرة</span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer" role="contentinfo">
+  <div class="footer-grid">
+    <div class="footer-brand"><a href="index.html" class="nav-logo"><div class="logo-icon" aria-hidden="true">🐾</div><div class="logo-text"><span class="logo-name">Loving Homes</span><span class="logo-sub">لوفينغ هومز</span></div></a><p>فندق الحيوانات الأليفة الأفضل. رعاية متميزة بحب حقيقي.</p><nav class="social-links" aria-label="التواصل الاجتماعي"><a href="#" class="social-link" aria-label="فيسبوك">📘</a><a href="#" class="social-link" aria-label="إنستغرام">📸</a><a href="#" class="social-link" aria-label="تويتر">🐦</a><a href="#" class="social-link" aria-label="يوتيوب">▶️</a></nav></div>
+    <div class="footer-col"><h4>صفحاتنا</h4><ul><li><a href="index.html">🏠 الرئيسية</a></li><li><a href="about.html">ℹ️ من نحن</a></li><li><a href="services.html">⭐ الخدمات</a></li><li><a href="packages.html">📦 الحزم</a></li><li><a href="rooms.html">🛏️ الغرف</a></li></ul></div>
+    <div class="footer-col"><h4>الخدمات</h4><ul><li><a href="grooming.html">✂️ الحلاقة والسبا</a></li><li><a href="veterinary.html">🏥 الرعاية البيطرية</a></li><li><a href="activities.html">🎾 الأنشطة</a></li><li><a href="gallery.html">🖼️ المعرض</a></li><li><a href="faq.html">❓ الأسئلة الشائعة</a></li></ul></div>
+    <div class="footer-col"><h4>تواصل معنا</h4><ul><li><a href="tel:+966XXXXXXXXX">📞 اتصل بنا</a></li><li><a href="mailto:info@lovinghomes.com">📧 البريد الإلكتروني</a></li><li><a href="contact.html">📍 موقعنا</a></li><li><a href="contact.html">💬 واتساب</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><p>© 2025 Loving Homes · لوفينغ هومز · جميع الحقوق محفوظة.</p><nav class="footer-bottom-links"><a href="#">سياسة الخصوصية</a><a href="#">الشروط والأحكام</a></nav></div>
+</footer>
+<script src="../js/main.js"></script>
+<script src="../js/sound-effects.js"></script>
+</body>
+</html>
+

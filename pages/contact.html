@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="تواصل مع لوفينغ هومز - احجز مكان رفيقك أو استفسر عن خدماتنا">
+<title>اتصل بنا · لوفينغ هومز</title>
+<link rel="stylesheet" href="../css/main.css"><link rel="stylesheet" href="../css/navbar.css">
+</head>
+<body>
+<a href="#main-content" class="skip-link">تخطَّ إلى المحتوى الرئيسي</a>
+<div class="bg-canvas" aria-hidden="true"><div class="bg-orb bg-orb-1"></div><div class="bg-orb bg-orb-2"></div><div class="bg-orb bg-orb-3"></div></div>
+<nav class="navbar" role="navigation" aria-label="القائمة الرئيسية">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo"><div class="logo-icon" aria-hidden="true">🐾</div><div class="logo-text"><span class="logo-name">Loving Homes</span><span class="logo-sub">لوفينغ هومز</span></div></a>
+    <ul class="nav-links" role="list"><li><a href="index.html">الرئيسية</a></li><li><a href="about.html">من نحن</a></li><li class="nav-dropdown"><a href="services.html">الخدمات</a><div class="dropdown-menu" role="menu"><a href="services.html" role="menuitem">جميع الخدمات</a><a href="grooming.html" role="menuitem">الحلاقة والسبا</a><a href="veterinary.html" role="menuitem">الرعاية البيطرية</a><a href="activities.html" role="menuitem">الأنشطة</a></div></li><li><a href="packages.html">الحزم</a></li><li><a href="rooms.html">الغرف</a></li><li><a href="gallery.html">المعرض</a></li><li><a href="videos.html">الفيديوهات</a></li><li><a href="contact.html" class="active">اتصل بنا</a></li></ul>
+    <div class="nav-cta"><a href="contact.html" class="btn btn-primary">احجز الآن 🐾</a></div>
+    <button class="burger" aria-label="فتح القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu" role="navigation"><a href="index.html">🏠 الرئيسية</a><a href="about.html">ℹ️ من نحن</a><a href="services.html">⭐ الخدمات</a><a href="packages.html">📦 الحزم</a><a href="rooms.html">🛏️ الغرف</a><a href="grooming.html">✂️ الحلاقة والسبا</a><a href="veterinary.html">🏥 الرعاية البيطرية</a><a href="activities.html">🎾 الأنشطة</a><a href="gallery.html">🖼️ المعرض</a><a href="videos.html">🎥 الفيديوهات</a><a href="faq.html">❓ الأسئلة الشائعة</a><a href="contact.html" class="active">📞 اتصل بنا</a></div>
+
+<main id="main-content">
+<header class="page-hero">
+  <nav class="breadcrumb" aria-label="مسار التنقل"><a href="index.html">الرئيسية</a> <span aria-hidden="true">›</span> <span aria-current="page">اتصل بنا</span></nav>
+  <h1>تواصل معنا 📞</h1>
+  <p>نحن هنا للإجابة على جميع استفساراتك وحجز مكان رفيقك المميز</p>
+</header>
+
+<section class="section section-dark" aria-labelledby="contact-title">
+  <div class="container">
+    <h2 id="contact-title" class="sr-only">نموذج التواصل</h2>
+    <div class="contact-grid">
+      <!-- FORM -->
+      <div>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;margin-bottom:8px;background:var(--g1);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">أرسل لنا رسالة ✉️</h3>
+        <p style="color:var(--smoke);margin-bottom:32px;">سنرد عليك خلال ساعات قليلة</p>
+        <form id="contactForm" novalidate aria-label="نموذج التواصل">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+            <div class="form-group"><label for="name">الاسم الكامل *</label><input type="text" id="name" name="name" placeholder="اسمك هنا" required aria-required="true"></div>
+            <div class="form-group"><label for="phone">رقم الهاتف *</label><input type="tel" id="phone" name="phone" placeholder="+966 XXX XXX XXX" required aria-required="true"></div>
+          </div>
+          <div class="form-group"><label for="email">البريد الإلكتروني *</label><input type="email" id="email" name="email" placeholder="your@email.com" required aria-required="true"></div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+            <div class="form-group"><label for="petType">نوع الحيوان الأليف</label>
+              <select id="petType" name="petType">
+                <option value="">اختر نوع الحيوان</option>
+                <option value="dog">كلب 🐕</option>
+              </select>
+            </div>
+            <div class="form-group"><label for="package">الحزمة المطلوبة</label>
+              <select id="package" name="package">
+                <option value="">اختر الحزمة</option>
+                <option value="premium">المميزة 💎</option>
+                <option value="classic">الكلاسيكية 🌟</option>
+                <option value="day">اليومية ☀️</option>
+                <option value="custom">مخصصة 🎯</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group"><label for="checkin">تاريخ الوصول</label><input type="date" id="checkin" name="checkin"></div>
+          <div class="form-group"><label for="message">رسالتك أو استفسارك</label><textarea id="message" name="message" placeholder="أخبرنا عن رفيقك واحتياجاته الخاصة..."></textarea></div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;font-size:1.05rem;padding:16px;">إرسال الرسالة 📨</button>
+        </form>
+      </div>
+      <!-- INFO -->
+      <div>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;margin-bottom:8px;background:var(--g1);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">معلومات التواصل 📍</h3>
+        <p style="color:var(--smoke);margin-bottom:32px;">تواصل بالطريقة التي تناسبك</p>
+        <div class="contact-info-item"><div class="ci-icon" aria-hidden="true">📞</div><div class="ci-text"><h4>الهاتف</h4><p>+966 XXX XXX XXX</p></div></div>
+        <div class="contact-info-item"><div class="ci-icon" aria-hidden="true">💬</div><div class="ci-text"><h4>واتساب</h4><p>+966 XXX XXX XXX</p></div></div>
+        <div class="contact-info-item"><div class="ci-icon" aria-hidden="true">📧</div><div class="ci-text"><h4>البريد الإلكتروني</h4><p>info@lovinghomes.com</p></div></div>
+        <div class="contact-info-item"><div class="ci-icon" aria-hidden="true">📍</div><div class="ci-text"><h4>الموقع</h4><p>المملكة العربية السعودية</p></div></div>
+        <div class="contact-info-item"><div class="ci-icon" aria-hidden="true">🕐</div><div class="ci-text"><h4>ساعات العمل</h4><p>24 ساعة · 7 أيام في الأسبوع</p></div></div>
+        <div style="margin-top:24px;padding:24px;background:rgba(245,158,11,.08);border:1px solid rgba(245,158,11,.2);border-radius:var(--r);" role="complementary" aria-label="خط الطوارئ">
+          <h4 style="margin-bottom:10px;color:var(--amber);">🚨 للحالات الطارئة</h4>
+          <p style="color:var(--smoke);font-size:.87rem;line-height:1.7;margin-bottom:18px;">فريقنا البيطري متوفر على مدار الساعة لأي حالة طارئة.</p>
+          <a href="tel:+966XXXXXXXXX" class="btn btn-gold" style="width:100%;justify-content:center;">📞 خط الطوارئ</a>
+        </div>
+        
+        <!-- Location Button - زر تحديد الموقع -->
+        <button id="locationBtn" class="location-btn" aria-label="عرض موقعك الحالي">
+          📍 عرض موقعك
+        </button>
+        <div id="locationResult" class="location-result" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer" role="contentinfo">
+  <div class="footer-grid">
+    <div class="footer-brand"><a href="index.html" class="nav-logo"><div class="logo-icon" aria-hidden="true">🐾</div><div class="logo-text"><span class="logo-name">Loving Homes</span><span class="logo-sub">لوفينغ هومز</span></div></a><p>فندق الحيوانات الأليفة الأفضل. رعاية متميزة بحب حقيقي.</p><nav class="social-links" aria-label="التواصل الاجتماعي"><a href="#" class="social-link" aria-label="فيسبوك">📘</a><a href="#" class="social-link" aria-label="إنستغرام">📸</a><a href="#" class="social-link" aria-label="تويتر">🐦</a><a href="#" class="social-link" aria-label="يوتيوب">▶️</a></nav></div>
+    <div class="footer-col"><h4>صفحاتنا</h4><ul><li><a href="index.html">🏠 الرئيسية</a></li><li><a href="about.html">ℹ️ من نحن</a></li><li><a href="services.html">⭐ الخدمات</a></li><li><a href="packages.html">📦 الحزم</a></li><li><a href="rooms.html">🛏️ الغرف</a></li></ul></div>
+    <div class="footer-col"><h4>الخدمات</h4><ul><li><a href="grooming.html">✂️ الحلاقة والسبا</a></li><li><a href="veterinary.html">🏥 الرعاية البيطرية</a></li><li><a href="activities.html">🎾 الأنشطة</a></li><li><a href="gallery.html">🖼️ المعرض</a></li><li><a href="faq.html">❓ الأسئلة الشائعة</a></li></ul></div>
+    <div class="footer-col"><h4>تواصل معنا</h4><ul><li><a href="tel:+966XXXXXXXXX">📞 اتصل بنا</a></li><li><a href="mailto:info@lovinghomes.com">📧 البريد الإلكتروني</a></li><li><a href="contact.html">📍 موقعنا</a></li><li><a href="contact.html">💬 واتساب</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><p>© 2025 Loving Homes · لوفينغ هومز · جميع الحقوق محفوظة.</p><nav class="footer-bottom-links"><a href="#">سياسة الخصوصية</a><a href="#">الشروط والأحكام</a></nav></div>
+</footer>
+<script src="../js/main.js"></script>
+<script src="../js/sound-effects.js"></script>
+</body>
+</html>

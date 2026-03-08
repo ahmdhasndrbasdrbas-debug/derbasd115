@@ -1,0 +1,475 @@
+/* ═══════════════════════════════════════════════
+   Loving Homes - Navbar Stylesheet
+   شريط التنقل - لوفينغ هومز
+══════════════════════════════════════════════ */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: 0 24px;
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  background: transparent;
+}
+
+.navbar.scrolled {
+  background: rgba(10, 10, 26, 0.99);
+  backdrop-filter: blur(36px);
+  border-bottom: 1px solid rgba(0, 212, 255, 0.25);
+  box-shadow: 0 15px 80px rgba(0, 0, 0, 0.9), 0 0 50px rgba(0, 212, 255, 0.1);
+}
+
+.nav-container {
+  max-width: 1350px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 90px;
+}
+
+/* Logo Styles */
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  text-decoration: none;
+  position: relative;
+}
+
+.logo-icon {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #00d4ff, #00ff88, #ff3366);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.7rem;
+  box-shadow: 0 0 30px rgba(0, 212, 255, 0.5), 0 0 60px rgba(0, 212, 255, 0.2);
+  transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+  position: relative;
+  overflow: hidden;
+  border: 2px solid #00d4ff;
+}
+
+.logo-icon::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: conic-gradient(transparent, rgba(255, 255, 255, 0.4), transparent);
+  animation: spin 4s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.logo-icon::after {
+  content: '';
+  position: absolute;
+  inset: 3px;
+  background: #0a0f1a;
+  border-radius: 12px;
+}
+
+.nav-logo:hover .logo-icon {
+  transform: scale(1.15) rotate(-8deg) skewX(-2deg);
+  box-shadow: 0 0 50px rgba(0, 212, 255, 0.7), 0 0 80px rgba(0, 255, 136, 0.4);
+  border-color: #00ff88;
+}
+
+.nav-logo:hover .logo-icon::before {
+  animation-duration: 1.5s;
+}
+
+.logo-name {
+  display: block;
+  font-family: 'Cairo', sans-serif;
+  font-size: 1.45rem;
+  font-weight: 800;
+  background: linear-gradient(90deg, #38e0ff, #00ff88, #66ffaa, #00d4ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: 1px;
+  animation: gradient-shift 3s ease infinite;
+  background-size: 200% 100%;
+}
+
+@keyframes gradient-shift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.logo-sub {
+  display: block;
+  font-size: 0.75rem;
+  color: #64748b;
+  letter-spacing: 4px;
+  margin-top: 3px;
+  font-weight: 500;
+}
+
+/* Navigation Links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  list-style: none;
+}
+
+.nav-links a {
+  display: block;
+  padding: 14px 22px;
+  color: #94a3b8;
+  text-decoration: none;
+  font-size: 0.98rem;
+  font-weight: 700;
+  border-radius: 12px;
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  white-space: nowrap;
+  position: relative;
+  border: 1px solid transparent;
+  text-transform: capitalize;
+  letter-spacing: 1px;
+}
+
+/* Hover effect - top line */
+.nav-links a::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #00d4ff, #00ff88);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.35s;
+  box-shadow: 0 0 15px #00d4ff;
+}
+
+/* Hover effect - bottom line */
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: rgba(0, 212, 255, 0.3);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.35s 0.1s;
+}
+
+.nav-links a:hover {
+  color: #e2e8f0;
+  background: rgba(0, 212, 255, 0.1);
+  border-color: rgba(0, 212, 255, 0.3);
+  transform: translateY(-3px);
+  text-shadow: 0 0 25px rgba(0, 212, 255, 0.8);
+}
+
+.nav-links a:hover::before {
+  transform: scaleX(1);
+}
+
+.nav-links a:hover::after {
+  transform: scaleX(1);
+}
+
+/* Active Link */
+.nav-links a.active {
+  color: #00d4ff;
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.15), rgba(0, 255, 136, 0.08));
+  border: 1px solid rgba(0, 212, 255, 0.4);
+  box-shadow: 0 0 30px rgba(0, 212, 255, 0.25), inset 0 0 20px rgba(0, 212, 255, 0.1);
+}
+
+.nav-links a.active:hover {
+  color: #00ff88;
+  border-color: rgba(0, 255, 136, 0.5);
+}
+
+/* Dropdown Menu */
+.nav-dropdown {
+  position: relative;
+}
+
+.nav-dropdown > a::after {
+  content: ' ▼';
+  font-size: 0.65rem;
+  color: #64748b;
+  transition: transform 0.35s, color 0.35s;
+}
+
+.nav-dropdown > a:hover::after {
+  color: #00d4ff;
+  transform: rotate(180deg);
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: calc(100% + 16px);
+  right: 0;
+  background: linear-gradient(180deg, rgba(30, 42, 69, 0.99), rgba(10, 10, 26, 0.99));
+  border: 1px solid rgba(0, 212, 255, 0.3);
+  border-radius: 16px;
+  padding: 14px;
+  min-width: 260px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-20px) scale(0.9);
+  transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+  backdrop-filter: blur(32px);
+  box-shadow: 0 40px 120px rgba(0, 0, 0, 0.9), 0 0 40px rgba(0, 212, 255, 0.15);
+}
+
+.nav-dropdown:hover .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0) scale(1);
+}
+
+.dropdown-menu a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 24px;
+  color: #94a3b8;
+  text-decoration: none;
+  font-size: 0.98rem;
+  border-radius: 12px;
+  transition: all 0.3s;
+  position: relative;
+  border: 1px solid transparent;
+}
+
+.dropdown-menu a::before {
+  content: '▸';
+  position: absolute;
+  right: 8px;
+  color: #00d4ff;
+  opacity: 0;
+  transition: opacity 0.2s, right 0.2s;
+}
+
+.dropdown-menu a:hover {
+  background: linear-gradient(90deg, rgba(0, 212, 255, 0.15), rgba(0, 255, 136, 0.08));
+  color: #00d4ff;
+  padding-right: 36px;
+  border-color: rgba(0, 212, 255, 0.2);
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.15);
+}
+
+.dropdown-menu a:hover::before {
+  opacity: 1;
+  right: 12px;
+}
+
+/* Mobile Menu Button (Burger) */
+.burger {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+  padding: 14px;
+  background: none;
+  border: none;
+  position: relative;
+}
+
+.burger::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 50px;
+  height: 50px;
+  background: rgba(0, 212, 255, 0.1);
+  border: 1px solid rgba(0, 212, 255, 0.3);
+  border-radius: 12px;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.burger:hover::before {
+  opacity: 1;
+}
+
+.burger span {
+  display: block;
+  width: 30px;
+  height: 3px;
+  background: linear-gradient(90deg, #00d4ff, #00ff88);
+  border-radius: 3px;
+  transition: all 0.4s cubic-bezier(0.68, -0.6, 0.32, 1.6);
+  box-shadow: 0 0 15px rgba(0, 212, 255, 0.6);
+  position: relative;
+  z-index: 1;
+}
+
+.burger:hover span:nth-child(1) {
+  width: 36px;
+}
+
+.burger:hover span:nth-child(3) {
+  width: 24px;
+}
+
+.burger.open span:nth-child(1) {
+  transform: translateY(9px) rotate(45deg);
+  background: linear-gradient(90deg, #00ff88, #00d4ff);
+  box-shadow: 0 0 20px rgba(0, 255, 136, 0.8);
+}
+
+.burger.open span:nth-child(2) {
+  opacity: 0;
+  transform: translateX(-20px);
+  width: 0;
+}
+
+.burger.open span:nth-child(3) {
+  transform: translateY(-9px) rotate(-45deg);
+  width: 36px;
+  background: linear-gradient(90deg, #00ff88, #00d4ff);
+  box-shadow: 0 0 20px rgba(0, 255, 136, 0.8);
+}
+
+/* Mobile Menu */
+.mobile-menu {
+  display: none;
+  position: fixed;
+  top: 90px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(180deg, rgba(10, 10, 26, 0.998), rgba(30, 42, 69, 0.998));
+  backdrop-filter: blur(36px);
+  padding: 30px 26px;
+  overflow-y: auto;
+  z-index: 999;
+  flex-direction: column;
+  gap: 12px;
+  border-top: 1px solid rgba(0, 212, 255, 0.15);
+}
+
+.mobile-menu::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 400px;
+  background: radial-gradient(ellipse at top, rgba(0, 212, 255, 0.1), transparent 60%);
+  pointer-events: none;
+}
+
+.mobile-menu.open {
+  display: flex;
+}
+
+.mobile-menu a {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 28px;
+  color: #94a3b8;
+  text-decoration: none;
+  font-size: 1.15rem;
+  font-weight: 700;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  transition: all 0.35s;
+  position: relative;
+  overflow: hidden;
+  text-transform: capitalize;
+  letter-spacing: 1px;
+}
+
+.mobile-menu a::before {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: 4px;
+  background: linear-gradient(180deg, #00d4ff, #00ff88);
+  border-radius: 3px;
+  opacity: 0;
+  transition: opacity 0.35s;
+  box-shadow: 0 0 20px #00d4ff;
+}
+
+.mobile-menu a:hover,
+.mobile-menu a.active {
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.12), rgba(0, 255, 136, 0.06));
+  border-color: rgba(0, 212, 255, 0.25);
+  color: #00d4ff;
+  transform: translateX(10px);
+  box-shadow: 0 0 40px rgba(0, 212, 255, 0.2);
+}
+
+.mobile-menu a:hover::before,
+.mobile-menu a.active::before {
+  opacity: 1;
+}
+
+.mobile-menu a.active {
+  color: #00ff88;
+  border-color: rgba(0, 255, 136, 0.4);
+  box-shadow: 0 0 40px rgba(0, 255, 136, 0.2);
+}
+
+/* Pulse Glow Animation for Logo */
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 30px rgba(0, 212, 255, 0.5), 0 0 60px rgba(0, 212, 255, 0.25);
+  }
+  50% {
+    box-shadow: 0 0 50px rgba(0, 212, 255, 0.7), 0 0 80px rgba(0, 255, 136, 0.35);
+  }
+}
+
+.logo-icon {
+  animation: pulse-glow 3s ease-in-out infinite;
+}
+
+/* Responsive */
+@media (max-width: 1150px) {
+  .nav-links {
+    display: none;
+  }
+  .burger {
+    display: flex;
+  }
+}
+
+@media (max-width: 800px) {
+  .navbar {
+    padding: 0 16px;
+  }
+  .nav-container {
+    height: 80px;
+  }
+  .mobile-menu {
+    top: 80px;
+  }
+  .logo-icon {
+    width: 50px;
+    height: 50px;
+    font-size: 1.4rem;
+  }
+  .logo-name {
+    font-size: 1.25rem;
+  }
+}
